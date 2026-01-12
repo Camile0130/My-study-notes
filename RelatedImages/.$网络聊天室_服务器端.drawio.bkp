@@ -1,0 +1,260 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.2.8 Chrome/140.0.7339.240 Electron/38.4.0 Safari/537.36" version="28.2.8">
+  <diagram name="第 1 页" id="yMZPviSYJlw3WsFAnY9L">
+    <mxGraphModel dx="970" dy="662" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2000" pageHeight="1600" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="wSAyM3htWoRnbuTLXeFz-1" target="wSAyM3htWoRnbuTLXeFz-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-1" value="网络聊天室服务器端" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="910" y="50" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="wSAyM3htWoRnbuTLXeFz-2" target="wSAyM3htWoRnbuTLXeFz-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-6" value="错误" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="wSAyM3htWoRnbuTLXeFz-5">
+          <mxGeometry x="0.1067" y="-1" relative="1" as="geometry">
+            <mxPoint x="-8" y="-1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="wSAyM3htWoRnbuTLXeFz-2" target="wSAyM3htWoRnbuTLXeFz-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-11" value="正确" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="wSAyM3htWoRnbuTLXeFz-10">
+          <mxGeometry x="-0.2222" y="-2" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-2" value="判断编译参数数量" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="910" y="160" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-4" value="退出程序" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1080" y="160" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="wSAyM3htWoRnbuTLXeFz-7" target="wSAyM3htWoRnbuTLXeFz-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-7" value="创建一个服务器实例&lt;div&gt;server&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="910" y="260" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="wSAyM3htWoRnbuTLXeFz-12" target="wSAyM3htWoRnbuTLXeFz-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-12" value="运行server.run()" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="910" y="360" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="wSAyM3htWoRnbuTLXeFz-14" target="wSAyM3htWoRnbuTLXeFz-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-18" value="连接成功" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="wSAyM3htWoRnbuTLXeFz-17">
+          <mxGeometry x="-0.1556" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-14" value="循环等待服务器连接" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="910" y="460" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="wSAyM3htWoRnbuTLXeFz-16">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="970.3333333333333" y="650" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-16" value="addTask添加任务到任务队列&lt;div&gt;任务为handleClient&lt;/div&gt;&lt;div&gt;同时唤醒一个线程工作&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="890" y="560" width="160" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="wSAyM3htWoRnbuTLXeFz-21" target="wSAyM3htWoRnbuTLXeFz-22">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-21" value="调用handleClient&lt;div&gt;处理客户端信息&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="910" y="650" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="wSAyM3htWoRnbuTLXeFz-22" target="wSAyM3htWoRnbuTLXeFz-24">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-22" value="先定义msg和buffer" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="910" y="740" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-24" value="循环接收客户端消息" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="910" y="830" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-26" value="" style="shape=curlyBracket;whiteSpace=wrap;html=1;rounded=1;labelPosition=left;verticalLabelPosition=middle;align=right;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1050" y="785" width="20" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-28" value="recv" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1100" y="785" width="145" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-29" value="若客户端下线，则遍历容器，并erase对应client" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1100" y="829" width="145" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-32" value="对msg进行deserialize" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1100" y="873" width="145" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-33" value="对消息类型进行判断" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1100" y="913" width="145" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-34" value="" style="shape=curlyBracket;whiteSpace=wrap;html=1;rounded=1;labelPosition=left;verticalLabelPosition=middle;align=right;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1050" y="240" width="20" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-35" value="socket" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1080" y="240" width="145" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-36" value="设置端口号快速重用" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1080" y="276" width="145" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-37" value="bind&amp;amp;listen" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1080" y="310" width="145" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-38" value="调用startThreadPool" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1080" y="350" width="145" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-39" value="" style="shape=curlyBracket;whiteSpace=wrap;html=1;rounded=1;labelPosition=left;verticalLabelPosition=middle;align=right;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="1230" y="310" width="20" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-40" value="循环创建numThread个线程" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1260" y="310" width="145" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-41" value="创建一个线程，并放入线程容器中" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1260" y="350" width="145" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-44" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="wSAyM3htWoRnbuTLXeFz-42" target="wSAyM3htWoRnbuTLXeFz-43">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-42" value="创建一个任务task" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1260" y="390" width="145" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-47" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="wSAyM3htWoRnbuTLXeFz-43" target="wSAyM3htWoRnbuTLXeFz-45">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1600" y="404" />
+              <mxPoint x="1600" y="384" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-51" value="任务队列没有空" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="wSAyM3htWoRnbuTLXeFz-47">
+          <mxGeometry x="0.1307" y="-2" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-48" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="wSAyM3htWoRnbuTLXeFz-43" target="wSAyM3htWoRnbuTLXeFz-46">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1600" y="404" />
+              <mxPoint x="1600" y="416" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-52" value="任务队列空了" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="wSAyM3htWoRnbuTLXeFz-48">
+          <mxGeometry x="0.0778" y="2" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-43" value="等待条件变量通知" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1440" y="390" width="145" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-45" value="从任务队列中取出一个，赋给task,然后执行" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1780" y="370" width="145" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-46" value="直接退出线程" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1780" y="402" width="145" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-53" value="" style="shape=curlyBracket;whiteSpace=wrap;html=1;rounded=1;flipH=1;labelPosition=right;verticalLabelPosition=middle;align=left;verticalAlign=middle;rotation=-90;" vertex="1" parent="1">
+          <mxGeometry x="1162.31" y="616.45" width="20" height="713.12" as="geometry" />
+        </mxCell>
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-59" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="wSAyM3htWoRnbuTLXeFz-54" target="wSAyM3htWoRnbuTLXeFz-58">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-54" value="LOGIN" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="802.5" y="1020" width="145" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-68" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="wSAyM3htWoRnbuTLXeFz-55" target="wSAyM3htWoRnbuTLXeFz-67">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-55" value="CHAT" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="997.5" y="1020" width="145" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-73" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="wSAyM3htWoRnbuTLXeFz-56" target="wSAyM3htWoRnbuTLXeFz-72">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-56" value="QUIT" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1197.5" y="1020" width="145" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-83" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="wSAyM3htWoRnbuTLXeFz-57" target="wSAyM3htWoRnbuTLXeFz-82">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-57" value="default" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1397.5" y="1020" width="145" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-61" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="wSAyM3htWoRnbuTLXeFz-58" target="wSAyM3htWoRnbuTLXeFz-60">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-58" value="创建一个互斥锁" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="803" y="1070" width="145" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-63" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="wSAyM3htWoRnbuTLXeFz-60" target="wSAyM3htWoRnbuTLXeFz-62">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-60" value="创建一个新的客户端对象" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="803" y="1120" width="145" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-62" value="将连接客户端的fd和cin&lt;div&gt;赋给客户端对象&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="803" y="1170" width="145" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-66" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="wSAyM3htWoRnbuTLXeFz-64" target="wSAyM3htWoRnbuTLXeFz-65">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-64" value="将客户端对象放入客户端容器" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="803" y="1220" width="145" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-65" value="将登录消息广播给所有客户端" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="803" y="1270" width="145" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-71" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="wSAyM3htWoRnbuTLXeFz-67" target="wSAyM3htWoRnbuTLXeFz-69">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-67" value="创建一个互斥锁" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="997.5" y="1070" width="145" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-69" value="将聊天消息广播给除自己之外的所有客户端" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="997.5" y="1120" width="145" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-77" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="wSAyM3htWoRnbuTLXeFz-72" target="wSAyM3htWoRnbuTLXeFz-74">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-72" value="创建一个互斥锁" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1197.5" y="1070" width="145" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-78" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="wSAyM3htWoRnbuTLXeFz-74" target="wSAyM3htWoRnbuTLXeFz-75">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-74" value="定义迭代器，遍历容器" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1197.5" y="1120" width="145" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-79" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="wSAyM3htWoRnbuTLXeFz-75" target="wSAyM3htWoRnbuTLXeFz-76">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-75" value="将容器中，对应的客户端对象erase删去" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1197.5" y="1170" width="145" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-81" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="wSAyM3htWoRnbuTLXeFz-76" target="wSAyM3htWoRnbuTLXeFz-80">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-76" value="将退出消息广播给所有客户端" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1198" y="1220" width="145" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-85" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="wSAyM3htWoRnbuTLXeFz-80" target="wSAyM3htWoRnbuTLXeFz-84">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-80" value="关闭当前客户端套接字" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1198" y="1270" width="145" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-82" value="服务器终端显示&lt;div&gt;“消息类型有误&quot;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1398" y="1070" width="145" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="wSAyM3htWoRnbuTLXeFz-84" value="退出程序" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1197.5" y="1320" width="145" height="28" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
